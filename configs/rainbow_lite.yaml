@@ -1,0 +1,12 @@
+# Full run: 2M agent steps (8M frames). About 6-10 hours on a Colab T4.
+run_name: rainbow_lite
+total_steps: 2000000
+buffer_size: 500000
+learning_starts: 50000
+n_step: 3
+double: true
+dueling: true
+prioritized: true
+eps_decay_steps: 250000
+eval_every: 100000
+eval_episodes: 10

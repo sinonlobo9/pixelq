@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pixelq"
+version = "1.0.0"
+description = "Rainbow-lite DQN (Double, Dueling, PER, n-step) for Atari Amidar with a reproducible evaluation protocol."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.2",
+    "gymnasium[other]>=1.0,<1.3",
+    "ale-py>=0.10",
+    "numpy>=1.26",
+    "pyyaml>=6.0",
+    "imageio>=2.34",
+    "matplotlib>=3.8",
+    "tensorboard>=2.16",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-cov>=5", "pre-commit>=3.7", "ruff>=0.6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["E501", "B905"]

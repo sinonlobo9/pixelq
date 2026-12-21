@@ -1,0 +1,7 @@
+{
+  "episodes": 10,
+  "avg_return": 1.2,
+  "std_return": 1.32664991614216,
+  "avg_steps": 574.9,
+  "max_steps": 1000
+}

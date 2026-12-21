@@ -1,0 +1,9 @@
+{
+  "policy": "uniform random",
+  "protocol": "ALE/Amidar-v5, sticky actions 0.25, up to 30 no-ops, frame skip 4, full games, raw (unclipped) score",
+  "episodes": 30,
+  "mean": 2.333,
+  "std": 3.438,
+  "min": 0.0,
+  "max": 14.0
+}

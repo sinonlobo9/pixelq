@@ -1,0 +1,32 @@
+{
+  "baseline (lr 2.5e-4, γ 0.99, ε→0.05 over 300k)": {
+    "episodes": 300,
+    "total_agent_steps": 191475,
+    "final_epsilon": 0.394,
+    "mean_return_last_50": 10.66
+  },
+  "re-run of baseline settings": {
+    "episodes": 300,
+    "total_agent_steps": 200756,
+    "final_epsilon": 0.364,
+    "mean_return_last_50": 11.04
+  },
+  "lr 1e-4, γ 0.95": {
+    "episodes": 300,
+    "total_agent_steps": 200612,
+    "final_epsilon": 0.365,
+    "mean_return_last_50": 15.52
+  },
+  "Boltzmann τ = 0.7": {
+    "episodes": 300,
+    "total_agent_steps": 172911,
+    "final_epsilon": 0.452,
+    "mean_return_last_50": 1.92
+  },
+  "ε→0.01 over 600k": {
+    "episodes": 300,
+    "total_agent_steps": 178670,
+    "final_epsilon": 0.705,
+    "mean_return_last_50": 4.16
+  }
+}
